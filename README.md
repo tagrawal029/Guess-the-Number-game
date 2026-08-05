@@ -1,13 +1,9 @@
-# Guess-the-Number-game
+# Guess the Number
 
-Python script: `Guess the Number game.py`
+Number guessing game with user input and win/lose logic.
 
 ## Overview
-
-_Add a short description of what this script does._
+The program picks a random number and the player has to guess it, with feedback on whether to guess higher or lower.
 
 ## Run it
-
-```
 python "Guess the Number game.py"
-```
