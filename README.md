@@ -1,9 +1,9 @@
 # Guess the Number
 
-Number guessing game with user input and win/lose logic.
-
-## Overview
-The program picks a random number and the player has to guess it, with feedback on whether to guess higher or lower.
+A number guessing game in Python. You pick the range, the computer picks a random number, and it tells you to go higher or lower until you get it.
 
 ## Run it
+
+```bash
 python "Guess the Number game.py"
+```
